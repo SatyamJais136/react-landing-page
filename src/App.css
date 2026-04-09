@@ -1,0 +1,39 @@
+.animate-marquee {
+    animation: marquee 25s linear infinite;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(100%);
+        /* start off-screen to the right */
+    }
+
+    100% {
+        transform: translateX(-90%);
+        /* move fully off-screen to the left */
+    }
+}
+
+.testimonial-swiper{
+    padding: 20px 0;
+}
+
+.testimonial-swiper .swiper-slide {
+    height: auto;
+}
+
+/* hide defalult swiper button  */
+.testimonial-swiper .swiper-slide-next::after,
+.testimonial-swiper .swiper-slide-prev::after {
+    display: none;
+}
+
+.swiper-slide-next, .swiper-slide-prev {
+    display: none;
+}
+
+.swiper-slide-next-custom.swiper-button-disabled,
+.swiper-slide-prev-custom.swiper-button-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
